@@ -36,7 +36,9 @@ You can use hard-coded JavaScript object with following structure;
 
 ### You can also run `node index.js` with parameters
 
-For example `node index.js mainURL=https://cerovac.com/a11y/sitemap.xml`  (cookie consent support TODO)
+For example `node index.js --mainURL=https://www.example.com/sitemap.xml --debug=true`  (cookie consent support in command line TODO)
+
+Added --debug=true just for Node output
 
 ## Analytics
 
